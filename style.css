@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Basic Reset and Global Styles */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+    margin-top: 20px; 
+    padding: 0;
+    background-color: #fff; 
+    display: flex;
+    justify-content: center;
+}
+/* Main Content Container */
+.post-container {
+    width: 100%;
+    max-width: 800px; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Image Placeholder Styling */
+.main-image-placeholder {
+    width: 100%;
+    height: 450px; 
+    background-color: #ccc;
+    background-image: url(image/download.jfif);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 40px;
+}
+
+/* Post Content Area */
+.post-content {
+    text-align: center; 
+    padding: 0 40px; 
+}
+
+/* Category Styling (ARTS & CULTURE) */
+.post-category {
+    font-size: 0.8em;
+    letter-spacing: 2px; 
+    color: #000;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Title Styling (LOVE & TRAGEDY IN HARMONY) */
+.post-title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2.5em; 
+    font-weight: normal; 
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Metadata Styling (Posted on...) */
+.post-meta {
+    font-size: 0.9em;
+    color: #666; 
+    margin-bottom: 50px; 
+}
+
+/* Main Body Text Container */
+.post-body {
+    text-align: left; 
+    max-width: 600px;
+    margin: 0 auto; 
+}
+
+/* Paragraph Styling */
+.post-body p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.05em;
+    line-height: 1.7; 
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* "Continue Reading" Link */
+.continue-reading {
+    display: block; 
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.continue-reading:hover {
+    text-decoration: underline;
+}
